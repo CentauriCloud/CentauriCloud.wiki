@@ -1,4 +1,3 @@
-# Overview
 A network built with the CentauriCloud project is built up by several components. All of these components listed below are required to get your network up and running. However there are several additional components called modules you can install.
 
 ### Centauri Cloud Master
