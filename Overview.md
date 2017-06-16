@@ -11,8 +11,8 @@ Templates are basically instances of Spigot servers. You can configure them loca
 ### Modules
 Modules can be used to expand the core functionality of the CentauriCloud-Master. You can use several officially supported modules built by the CentauriCloud-Team or search for community-powered ones. If you're a Java developer you can use the CentauriCloud API to build your own modules. The CloudAPI is explained in another section.
 
-## Centauri Cloud Deamon
-The deamon is the part of the cloud which is connected to the master. You can install the daemon on any piece of hardware where you want to run your Minecraft server. The master is sharing the templates with the daemon, so any template is available on every server. The master is also telling the daemon when to start which server. So you can take full control over your network via master modules. 
+## Centauri Cloud Daemon
+The daemon is the part of the cloud which is connected to the master. You can install the daemon on any piece of hardware where you want to run your Minecraft server. The master is sharing the templates with the daemon, so any template is available on every server. The master is also telling the daemon when to start which server. So you can take full control over your network via master modules. 
 
 To prevent overloading, the daemon is reporting resource usage to the master server. The master server can be configured to decide when the daemon is able to handle another server instance and when not. The server running the daemon can be fully independent of the master server. However, it has to be able to communicate with the master server. 
 
