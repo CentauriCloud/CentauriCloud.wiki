@@ -5,8 +5,11 @@ The master is the heart of the whole system. Its job is to control and load bala
 
 Since your network should be up 24/7, the master should also be running all the time. 
 
+### Templates
+Templates are basically instances of Spigot servers. You can configure them locally with your own plugins and settings. When the master is started it will share copies of your templates with all connected deamons. The deamons now will be able to start these preconfigured servers.
+
 ### Modules
-Modules can be used to expand the core functionality of the CentauriCloud-Master. You can use several officially supported modules built by the CentauriCloud-Team or search for community powered ones. If you're a Java developer you can use the CentauriCloud API to build your own modules. The CloudAPI is explained in another section.
+Modules can be used to expand the core functionality of the CentauriCloud-Master. You can use several officially supported modules built by the CentauriCloud-Team or search for community-powered ones. If you're a Java developer you can use the CentauriCloud API to build your own modules. The CloudAPI is explained in another section.
 
 ## Centauri Cloud Deamon
 The deamon is the part of the cloud which is connected to the master. You can install the deamon on any piece of hardware where you want to run your Minecraft server. The master is sharing the templates with the deamon, so any template is available on every server. The master is also telling the deamon when to start which server. So you can take full control over your network via master modules. 
