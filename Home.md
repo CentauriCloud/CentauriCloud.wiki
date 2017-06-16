@@ -6,7 +6,7 @@ CentauriCloud is based on Netty and built from the ground up with performance in
 Before you get started, you should read the [overview](https://github.com/CentauriCloud/CentauriCloud/wiki/Overview) page for a brief introduction to our approach. Since CentauriCloud is completely free to use, you can download it here on GitHub or at Spigot.
 
 ## Hardware requirements
-The hardware requirements depend on player count, loaded plugins etc. However, your server hosting the master should offer at least
+The hardware requirements depend on player count, loaded plugins etc. However, the server running the master should fulfill the following requirements 
 - 200MB RAM
 - 1 Core
 - 20MB Disk Space + 60MB for each Template
