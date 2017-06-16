@@ -1,2 +1,3 @@
 * [Home](https://github.com/CentauriCloud/CentauriCloud/wiki)
 * [Overview](https://github.com/CentauriCloud/CentauriCloud/wiki/Overview)
+* [Installation guide](https://github.com/CentauriCloud/CentauriCloud/wiki/Setup-guide)
