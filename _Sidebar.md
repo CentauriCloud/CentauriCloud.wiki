@@ -12,4 +12,5 @@
   * [Modules](https://github.com/CentauriCloud/CentauriCloud/wiki/Modules)
 
 # German
+* [Startseite](https://github.com/CentauriCloud/CentauriCloud/wiki/Home-de)
 *coming soon*
