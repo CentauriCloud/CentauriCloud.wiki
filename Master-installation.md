@@ -20,18 +20,21 @@ will generate a new template called "test". You can find it at
 ```
 <installation-directory>/templates/test
 ```
-Here you'll find the CentauriCloud configuration file **centauricloud.properties**. This file contains settings regarding the Spigot server as well as the cloud configuration.
+Here you'll find the CentauriCloud configuration file **centauricloud.properties**. This file contains settings regarding the Spigot server as well as the cloud configuration. 
+
+> **Important!** The prefix in the *centauricloud.properties* file has to be identical to the template name. 
 
 ## Configuring the template
-The template is a fully working Spigot server. To get it up and running you have to download and install a Spigot server in the template directory. In order to do this, you have to [download](https://getspigotmc.org) or [build Spigot](https://www.spigotmc.org/wiki/buildtools/) yourself.
+The template is a fully working Spigot server. To get it up and running you have to download and install a Spigot server in the template directory. In order to do this, you have to [download](https://getspigotmc.org) or [build Spigot](https://www.spigotmc.org/wiki/buildtools/) yourself. 
 
-After your started the server the first time, you'll have to set eula in the **eula.txt** file to true. After you've done this, you can copy the **eula.txt** file to your shared directory. So it'll be shipped to all templates by default. To connect the Spigot server to the cloud, you have to install the **CentauriCloud-SpigotConnector** plugin. After you've installed the plugin and reloaded the server, you have to set the prefix inside the plugin configuration to the same string like your server name (the prefix **is** case-sensetive!). 
+After your started the server the first time, you'll have to set eula in the **eula.txt** file to true. After you've done this, you can copy the **eula.txt** file to your shared directory. So it'll be shipped to all templates by default. To connect the Spigot server to the cloud, you have to install the **CentauriCloud-SpigotConnector** plugin. After you've installed the plugin and reloaded the server, Spigot should connect to the master. 
 
-If you're running the Spigot server on a different host than your master, you have to double check the host inside the plugin configuration. 
+> If you're running the Spigot server on a different host than your master, you have to double check the host inside the plugin configuration. 
 
 After you've configured the Spigot server, you have to pack the build the template with the 
 ```
 templates build test
 ```
+command. 
 
 Next: [BungeeCord installation](https://github.com/CentauriCloud/CentauriCloud/wiki/BungeeCord-setup)
