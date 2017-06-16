@@ -4,4 +4,4 @@ In order to get started, CentauriCloud requires some initial setup. The followin
 - Spigot setup
 - Webinterface installation
 
-Next: [Master-Deamon installation](https://github.com/CentauriCloud/wiki/Master-Deamon-setup)
+Next: [Master-Deamon installation](https://github.com/CentauriCloud/CentauriCloud/wiki/Master-Deamon-setup)
