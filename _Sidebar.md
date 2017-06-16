@@ -3,7 +3,7 @@
 * [Overview](https://github.com/CentauriCloud/CentauriCloud/wiki/Overview)
 * [Installation guide](https://github.com/CentauriCloud/CentauriCloud/wiki/Setup-guide)
   * [Master installation](https://github.com/CentauriCloud/CentauriCloud/wiki/Master-installation)
-  * [BungeeCord installation](https://github.com/CentauriCloud/CentauriCloud/wiki/BungeeCord)
+  * [BungeeCord installation](https://github.com/CentauriCloud/CentauriCloud/wiki/BungeeCord-installation)
   * [Daemon installation](https://github.com/CentauriCloud/CentauriCloud/wiki/Daemon-installation)
 * Configuration
   * [Master configuration](#!)
