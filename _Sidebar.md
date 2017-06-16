@@ -1,3 +1,4 @@
+# English
 * [Home](https://github.com/CentauriCloud/CentauriCloud/wiki)
 * [Overview](https://github.com/CentauriCloud/CentauriCloud/wiki/Overview)
 * [Installation guide](https://github.com/CentauriCloud/CentauriCloud/wiki/Setup-guide)
@@ -8,3 +9,6 @@
   * [Daemon configuration](https://github.com/CentauriCloud/CentauriCloud/wiki/Daemon-Configuration)
   * [Templates](https://github.com/CentauriCloud/CentauriCloud/wiki/Templates)
   * [Modules](https://github.com/CentauriCloud/CentauriCloud/wiki/Modules)
+
+# German
+*coming soon*
