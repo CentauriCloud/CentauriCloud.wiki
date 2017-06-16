@@ -4,3 +4,4 @@
   * [Master installation](https://github.com/CentauriCloud/CentauriCloud/wiki/Master-installation)
   * [Daemon installation](https://github.com/CentauriCloud/CentauriCloud/wiki/Daemon-installation)
 * Configuration
+  * [Daemon configuration](https://github.com/CentauriCloud/CentauriCloud/wiki/Daemon-Configuration)
