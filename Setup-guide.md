@@ -5,4 +5,4 @@ In order to get started, CentauriCloud requires some initial setup. The followin
 - Deamon installation
 - Webinterface installation
 
-Next: [Master-Deamon installation](https://github.com/CentauriCloud/CentauriCloud/wiki/Master-Deamon-setup)
+Next: [Master-Deamon installation](https://github.com/CentauriCloud/CentauriCloud/wiki/Master-installation)
