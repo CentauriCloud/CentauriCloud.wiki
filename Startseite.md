@@ -9,6 +9,8 @@ Die Hardwareanforderungen sind stark von Spieleranzahl, installierten Plugins et
 - 1 Core
 - 20MB Festplattenspeicher + 60MB pro Servertemplate
 
+> **Wichtig!** Alle Komponenten des offiziellen Centauri Cloud Projektes benötigen **Java 8** um zu funktionieren!
+
 ## Support
 Wir bieten Support über Discord an. Allerdings ist CentauriCloud kein professionelles Projekt, daher gibt es keine festen Supportzeiten. Trotzdem werden wir versuchen, so schnell wie möglich zu helfen. 
 
