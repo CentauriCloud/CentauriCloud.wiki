@@ -10,6 +10,8 @@
   * [Daemon configuration](https://github.com/CentauriCloud/CentauriCloud/wiki/Daemon-Configuration)
   * [Templates](https://github.com/CentauriCloud/CentauriCloud/wiki/Templates)
   * [Modules](https://github.com/CentauriCloud/CentauriCloud/wiki/Modules)
+* Development
+  * _coming soon_
 
 # German
 * [Startseite](https://github.com/CentauriCloud/CentauriCloud/wiki/Startseite)
