@@ -12,7 +12,7 @@ After execution, the new template is stored in your template directory. The fold
 | shared_files  | The shared files which will be copied from the [shared files directory](#shared-files)
 | start_command | The command which will be used to start the server
 | minServersFree| The minimum amount of servers with this instance
-| maxPlayers    | The maximum player amount for the template 
+| maxPlayers    | The maximum player amount for an single instance
 
 ## Shared files
 Shared files are stored by default inside the *shared/* directory of your installation. These are files which are meant to be identical across all templates (for example **eula.txt**). These files can be added in the **shared_files** option of the template configuration. If you decide to change the shared_files option, you have to rebuild and redistribute the new version to the daemons. 
