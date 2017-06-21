@@ -12,6 +12,7 @@
   * [Modules](https://github.com/CentauriCloud/CentauriCloud/wiki/Modules)
 * Development
   * _coming soon_
+  * [First plugin](https://github.com/CentauriCloud/CentauriCloud/wiki/First-Plugin)
 
 # German
 * [Startseite](https://github.com/CentauriCloud/CentauriCloud/wiki/Startseite)
