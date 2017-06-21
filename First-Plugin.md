@@ -6,14 +6,16 @@ If you want to develop your own module you can checkout this guidelines. We will
 
 First you have to download and compile the source-code.
 After compiling you can use the "centauricloud-master" as an dependency in Maven:
+```xml
+<dependency>
+    <groupId>org.centauri.cloud</groupId>
+    <artifactId>centauricloud-master</artifactId>
+    <version>1.0-SNAPSHOT</version> //Always use the newest snapshot!
+    <scope>provided</scope>
+</dependency>
 
->     <dependency>
->       <groupId>org.centauri.cloud</groupId>
->       <artifactId>centauricloud-master</artifactId>
->       <version>1.0-SNAPSHOT</version> //Always use the newest snapshot!
->       <scope>provided</scope>
->     </dependency>
-
+```
+>     
 ## Define the main class
 
 The master has to know the main class of your module. To let the master know the main class we must define the following file:
@@ -26,7 +28,7 @@ In this file you have to write the path of your main class.
 ## Writing the main class
 
 Example:
-
+```java
 public class YourModule extends AbstractModule {
 	
 	@Override
@@ -50,5 +52,5 @@ public class YourModule extends AbstractModule {
 	}
 
 }
-
+```
 
