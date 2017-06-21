@@ -1,11 +1,11 @@
 # Developer guide - First plugin
 
-If you want to develop your own module you can checkout this guidelines. We will teach you how to register the plugin and listening for events.
+If you want to develop your own module you can checkout this guide. We will teach you how to register the plugin and listen for events.
 
 ## Maven dependency
 
-First you have to download and compile the source-code.
-After compiling you can use the "centauricloud-master" as an dependency in Maven:
+First you'll have to download and compile the source-code.
+After compiling the source you can use the "centauricloud-master" as a dependency in Maven:
 ```xml
 <dependency>
     <groupId>org.centauri.cloud</groupId>
