@@ -3,6 +3,10 @@ The daemon is able to run on almost any piece of hardware supporting Java. Howev
 
 ## Prefixing
 Inside the daemon configuration, you have the option to define a prefix for your daemon. The default value is *daemon*. You can use the prefix to represent the type of server you're running on if your network is split over multiple hosts. If you decide to use a prefix, it will show up in the **servers** command and on the web panel (if installed).
+***
+
+The prefix can only contains following characters: [a-Z][0-9]
+
 
 ## Configuration Options
 |config value  |type      |                           |default    |
