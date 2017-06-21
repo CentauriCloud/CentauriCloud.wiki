@@ -27,7 +27,7 @@ In this file you have to write the path of your main class.
 
 Example:
 
-public classCentauriCloudLoggere extends AbstractModule {
+public class YourModule extends AbstractModule {
 	
 	@Override
 	public void onEnable() {
