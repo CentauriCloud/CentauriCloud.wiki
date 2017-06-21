@@ -13,6 +13,7 @@
 * Development
   * _coming soon_
   * [First plugin](https://github.com/CentauriCloud/CentauriCloud/wiki/First-Plugin)
+  * [Listening for Events](https://github.com/CentauriCloud/CentauriCloud/wiki/Registering-a-listener)
 
 # German
 * [Startseite](https://github.com/CentauriCloud/CentauriCloud/wiki/Startseite)
