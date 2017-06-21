@@ -31,7 +31,7 @@ After your started the server the first time, you'll have to set eula in the **e
 
 After you've configured the Spigot server, you have to pack the build the template with the 
 ```
-templates build test
+template build test
 ```
 command. 
 
