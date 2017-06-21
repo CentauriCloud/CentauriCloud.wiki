@@ -1,10 +1,10 @@
-# Developer guide - First plugin
+# Developer Guide - First plugin
 
-If you want to develop your own module you can checkout this guide. We will teach you how to register the plugin and listen for events.
+If you want to develop your own module you can check out this guide. We will teach you how to register the plugin and listen for events.
 
 ## Maven dependency
 
-First you'll have to download and compile the source-code.
+First, you'll have to download and compile the source-code.
 After compiling the source you can use the "centauricloud-master" as a dependency in Maven:
 ```xml
 <dependency>
@@ -15,10 +15,10 @@ After compiling the source you can use the "centauricloud-master" as a dependenc
 </dependency>
 
 ```
->     
+   
 ## Define the main class
 
-The master has to know the main class of your module. To let the master know the main class we must define the following file:
+In order for the module to work, you have to configure the main class. In order to do that, you need to add the following file to your package.
 > <your module>/src/main/resources/META-INF/services/org.centauri.cloud.cloud.module.Module
 
 In this file you have to write the path of your main class.
