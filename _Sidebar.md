@@ -11,7 +11,6 @@
   * [Templates](https://github.com/CentauriCloud/CentauriCloud/wiki/Templates)
   * [Modules](https://github.com/CentauriCloud/CentauriCloud/wiki/Modules)
 * Development
-  * _coming soon_
   * [First plugin](https://github.com/CentauriCloud/CentauriCloud/wiki/First-Plugin)
   * [Listening for Events](https://github.com/CentauriCloud/CentauriCloud/wiki/Registering-a-listener)
   * [Calling custom Events](https://github.com/CentauriCloud/CentauriCloud/wiki/Calling-own-events)
