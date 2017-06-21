@@ -16,8 +16,6 @@ public class MyCustomEvent implements Event {
 Since your custom event is just a normal class, you can add properties while construction and get them when listening for events. 
 
 ```java
-package org.centauri.cloud.cloud.event.events;
-
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;
 import org.centauri.cloud.cloud.event.Event;
