@@ -14,15 +14,13 @@ After you started the file, you'll see some new files. You can leave the program
 In order to start and stop new servers automatically, you have to define templates. These templates are configurable exactly like a normal Spigot server and will be shared with all connected deamons. In order to make them visible for the master, you have to install the CentauriCloud-SpigotConnector as a Spigot plugin. 
 
 ```
-templates create test
+template create test
 ```
 will generate a new template called "test". You can find it at
 ```
 <installation-directory>/templates/test
 ```
 Here you'll find the CentauriCloud configuration file **centauricloud.properties**. This file contains settings regarding the Spigot server as well as the cloud configuration. 
-
-> **Important!** The prefix in the *centauricloud.properties* file has to be identical to the template name. 
 
 ## Configuring the template
 The template is a fully working Spigot server. To get it up and running you have to download and install a Spigot server in the template directory. In order to do this, you have to [download](https://getspigotmc.org) or [build Spigot](https://www.spigotmc.org/wiki/buildtools/) yourself. 
